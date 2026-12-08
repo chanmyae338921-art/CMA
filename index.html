@@ -1,287 +1,118 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title></title>
 </head>
-<body>
-<title>Sneaker Store</title>
+<title> Sneaker Store </title>
 
     <style>
-        body {
-            font-family: Arial;
-            background-color: #f2f2f2;
-            margin: 0;
-        }
+body {
+    margin: 0;
+    background: #080808;
+    color: white;
+    font-family: Arial;
+}
 
-        header {
-            background-color: black;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
+header {
+    padding: 25px;
+    background: black;
+    text-align: center;
+    border-bottom: 2px solid gold;
+}
 
-        h1 {
-            margin: 0;
-        }
+header h1 {
+    color: gold;
+    letter-spacing: 4px;
+}
 
-        .container {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 25px;
-            padding: 30px;
-        }
+.welcome {
+    text-align: center;
+    padding: 60px 20px;
+}
 
-        .product {
-            background-color: white;
-            width: 230px;
-            padding: 15px;
-            text-align: center;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px gray;
-        }
+.welcome h1 {
+    font-size: 50px;
+}
 
-        .product img {
-            width: 100%;
-            height: 180px;
-            object-fit: contain;
-        }
+.welcome h1 span {
+    color: gold;
+}
 
-        .product h2 {
-            font-size: 20px;
-        }
+.welcome p {
+    color: #ccc;
+    font-size: 18px;
+}
 
-        .price {
-            color: red;
-            font-size: 20px;
-            font-weight: bold;
-        }
+.shoes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
 
-        button {
-            background-color: black;
-            color: white;
-            padding: 10px 20px;
-            border: none;
-            cursor: pointer;
-            border-radius: 5px;
-        }
+.shoes img {
+    width: 280px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid gold;
+}
 
-        button:hover {
-            background-color: white;
-        }
+button {
+    background: gold;
+    color: black;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
 
 
-    </style>
+}
+</style>
 </head>
 
 <body>
 
 <header>
-    <h1>SNEAKER STORE</h1>
-    <p>Find Your Favorite Sneakers</p>
+    <h1>SNEAKER ZONE</h1>
+    <p>STEP INTO LUXURY</p>
 </header>
 
-<div class="container">
+<section class="welcome">
 
-    <div class="product">
-        <img src="CMA/q10.png">
-        <h2>Baleaciaga</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
+    <h1>WELCOME TO <span>SNEAKER ZONE</span></h1>
 
-    <div class="product">
-        <img src="CMA/q11.png">
-        <h2>Baleaciaga</h2>
-        <p class="price">120,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
+    <p>
+    Discover Luxury Sneakers From
+    Balenciaga, Chanel and Gucci.
+    </p>
 
-    <div class="product">
-        <img src="CMA/q12.png">
-        <h2>Baleaciaga</h2>
-        <p class="price">100,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
+</section>
 
-    <div class="product">
-        <img src="CMA/q3.png">
-        <h2>Baleaciaga</h2>
-        <p class="price">85,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q13.png">
-        <h2>Chanel</h2>
-        <p class="price">150,000000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q14.png">
-        <h2>Chanel</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q15.png">
-        <h2>Chanel</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q16.png">
-        <h2>Chanel</h2>
-        <p class="price">150,000000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q17.png">
-        <h2>Chanel</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q18.png">
-        <h2>Chanel</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q19.png">
-        <h2>Chanel</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q20.png">
-        <h2>Chanel</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q21.png">
-        <h2>Chanel</h2>
-        <p class="price">80000000MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q22.png">
-        <h2>Chanel</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q23.png">
-        <h2>Chanel</h2>
-        <p class="price">50,000000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q24.png">
-        <h2>Gucci</h2>
-        <p class="price">10000,000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q25.png">
-        <h2>Gucci</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q26.png">
-        <h2>Gucci</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q27.png">
-        <h2>Gucci</h2>
-        <p class="price">50,000000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q28.png">
-        <h2>Gucci</h2>
-        <p class="price">70,000000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q29.png">
-        <h2>Gucci</h2>
-        <p class="price">80,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q30.png">
-        <h2>Gucci</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q31.png">
-        <h2>Gucci</h2>
-        <p class="price">40,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q32.png">
-        <h2>Gucci</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q32.png">
-        <h2>Gucci</h2>
-        <p class="price">70,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q4.png">
-        <h2>Baleaciaga</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q5.png">
-        <h2>Baleaciaga</h2>
-        <p class="price">150,00000MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q6.png">
-        <h2>Baleaciaga</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q7.png">
-        <h2>Baleaciaga</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q8.png">
-        <h2>Baleaciaga</h2>
-        <p class="price">50,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q9.png">
-        <h2>Baleaciaga</h2>
-        <p class="price">90,00000MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
-    <div class="product">
-        <img src="CMA/q10.png">
-        <h2>Baleaciaga</h2>
-        <p class="price">150,00000 MMK</p>
-        <button><a href="Web5.html">Buy Now</a></button>
-    </div>
+<div class="shoes">
+
+    <img src="CMA/q11.png">
+
+    <img src="CMA/q16.png">
+
+    <img src="CMA/q31.png">
 
 </div>
+
+<div style="text-align:center; padding:40px;">
+    <button><a href="Web4.html">SHOP NOW →</a></button>
+</div>
+
 
 
 </body>
