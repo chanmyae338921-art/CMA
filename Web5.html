@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+<section id="checkout">
+
+<style>
+#checkout {
+    background: #151515;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#checkout h1 {
+    color: gold;
+    font-size: 35px;
+}
+
+.checkout-box {
+    background: #222;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid gold;
+}
+
+.checkout-box input,
+.checkout-box select {
+    width: 90%;
+    padding: 13px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+}
+
+.checkout-box button {
+    width: 95%;
+    margin-top: 20px;
+}
+</style>
+
+<h1>CHECKOUT</h1>
+<p>Complete Your Order</p>
+
+<div class="checkout-box">
+
+    <form>
+
+        <input type="text"
+        placeholder="Customer Name" required>
+
+        <input type="tel"
+        placeholder="Phone Number" required>
+
+        <input type="text"
+        placeholder="Delivery Address" required>
+
+        <select required>
+            <option value="">Select Sneaker</option>
+            <option>Balenciaga</option>
+            <option>Chanel</option>
+            <option>Gucci</option>
+        </select>
+
+        <input type="number"
+        placeholder="Quantity" min="1" required>
+
+        <select required>
+            <option value="">Payment Method</option>
+            <option>Cash on Delivery</option>
+            
+        </select>
+
+        <button type="submit">
+            PLACE ORDER
+        </button>
+
+    </form>
+
+</div>
+
+</section>
+</body>
+</html>
