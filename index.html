@@ -4,211 +4,115 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title></title>
-	<style>
-		* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
+</head>
+<title> Sneaker Store </title>
 
+    <style>
 body {
-    background: #f5f5f5;
-}
-
-
-
-
-.logo {
-    font-size: 25px;
-    font-weight: bold;
-}
-
-.logo span,
-footer span {
-    color: orange;
-}
-
-nav a {
+    margin: 0;
+    background: #080808;
     color: white;
-    text-decoration: none;
-    margin: 0 15px;
+    font-family: Arial;
 }
 
-nav a:hover {
-    color: orange;
-}
-
-
-
-.account-box {
-    background: white;
-    width: 420px;
-    padding: 35px;
-    border-radius: 10px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-    margin: auto;
-}
-
-.account-box h2 {
+header {
+    padding: 25px;
+    background: black;
     text-align: center;
-    font-size: 28px;
-    margin-bottom: 10px;
+    border-bottom: 2px solid gold;
 }
 
-.subtitle {
+header h1 {
+    color: gold;
+    letter-spacing: 4px;
+}
+
+.welcome {
     text-align: center;
-    color: #777;
-    margin-bottom: 30px;
+    padding: 60px 20px;
 }
 
-
-.account-box label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: bold;
+.welcome h1 {
+    font-size: 50px;
 }
 
-.account-box input {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 20px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+.welcome h1 span {
+    color: gold;
 }
 
-.account-box input:focus {
-    outline: none;
-    border-color: orange;
+.welcome p {
+    color: #ccc;
+    font-size: 18px;
 }
 
-.forgot {
-    display: block;
-    text-align: right;
-    color: orange;
-    text-decoration: none;
-    margin-bottom: 20px;
+.shoes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
 }
 
-/* Button */
-.account-box button {
-    width: 100%;
-    background: orange;
-    color: white;
+.shoes img {
+    width: 280px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid gold;
+}
+
+button {
+    background: gold;
+    color: black;
+    padding: 15px 40px;
     border: none;
-    padding: 14px;
-    border-radius: 5px;
-    font-size: 16px;
+    border-radius: 30px;
+    font-size: 18px;
     font-weight: bold;
     cursor: pointer;
 }
 
-.account-box button:hover {
-    background: #e69500;
-}
-
-/* Switch Account */
-.switch {
-    text-align: center;
-    margin-top: 25px;
-    color: #555;
-}
-
-.switch a {
-    color: orange;
-    text-decoration: none;
-    font-weight: bold;
+button:hover {
+    background: white;
 }
 
 
-
-
-
-    header {
-        flex-direction: column;
-        gap: 20px;
-        padding: 20px;
-    }
-
-    nav {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 10px;
-    }
-
-    nav a {
-        margin: 0;
-    }
-
-    .account-container {
-        padding: 30px 15px;
-    }
-
-    .account-box {
-        width: 100%;
-        max-width: 420px;
-    }
-	</style>
+}
+</style>
 </head>
+
 <body>
 
-	 <title>SneakerZone - Login & Register</title>
-    <link rel="stylesheet" href="login.css">
-</head>
-<body>
+<header>
+    <h1>SNEAKER ZONE</h1>
+    <p>STEP INTO LUXURY</p>
+</header>
 
-    
-    
+<section class="welcome">
 
-       
-        <div class="account-box" id="register">
+    <h1>WELCOME TO <span>SNEAKER ZONE</span></h1>
 
-            <h2>Create Account</h2>
-            <p class="subtitle">Join SneakerZone today!</p>
+    <p>
+    Discover Luxury Sneakers From
+    Balenciaga, Chanel and Gucci.
+    </p>
 
-            <form action="#" method="post">
+</section>
 
-                <label>Full Name</label>
-                <input type="text"
-                       placeholder="Enter your full name"
-                       required>
+<div class="shoes">
 
-                <label>Email Address</label>
-                <input type="email"
-                       placeholder="Enter your email"
-                       required>
+    <img src="CMA/q11.png">
 
-                <label>Phone Number</label>
-                <input type="tel"
-                       placeholder="Enter your phone number"
-                       required>
+    <img src="CMA/q16.png">
 
-                <label>Password</label>
-                <input type="password"
-                       placeholder="Create password"
-                       required>
+    <img src="CMA/q31.png">
 
-                <label>Confirm Password</label>
-                <input type="password"
-                       placeholder="Confirm password"
-                       required>
+</div>
 
-                <button type="submit"><a href="PAGE2.html">REGISTER</a></button>
+<div style="text-align:center; padding:40px;">
+    <button><a href="Web4.html">SHOP NOW →</a></button>
+</div>
 
-            </form>
-
-           
-
-            
-
-        </div>
-
-   
-
-   
-
-    
 
 
 </body>
