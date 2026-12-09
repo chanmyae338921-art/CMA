@@ -1,89 +1,168 @@
 <!DOCTYPE html>
 <html>
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title></title>
-</head>
-<body>
-<section id="checkout">
-
-<style>
-#checkout {
-    background: #151515;
-    padding: 50px 20px;
-    text-align: center;
+    <title>Checkout Page</title>
+    <link rel="stylesheet" href="checkout.css">
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-#checkout h1 {
-    color: gold;
-    font-size: 35px;
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.container {
+    width: 85%;
+    margin: 40px auto;
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 30px;
 }
 
 .checkout-box {
-    background: #222;
-    max-width: 450px;
-    margin: 30px auto;
+    display: flex;
+    width: 50%;
+    gap: 30px;
+    background: white;
     padding: 30px;
-    border-radius: 15px;
-    border: 1px solid gold;
+    border-radius: 10px;
+    margin: auto;
+    
 }
 
-.checkout-box input,
-.checkout-box select {
-    width: 90%;
-    padding: 13px;
-    margin: 10px;
-    border: none;
-    border-radius: 8px;
+.customer {
+    flex: 2;
 }
 
-.checkout-box button {
-    width: 95%;
+
+
+h3 {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 5px;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
     margin-top: 20px;
+    background: #111;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
 }
-</style>
 
-<h1>CHECKOUT</h1>
-<p>Complete Your Order</p>
+button:hover {
+    background: #444;
+}
 
-<div class="checkout-box">
 
-    <form>
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
 
-        <input type="text"
-        placeholder="Customer Name" required>
 
-        <input type="tel"
-        placeholder="Phone Number" required>
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+    </style>
+</head>
+<body>
 
-        <input type="text"
-        placeholder="Delivery Address" required>
+<header>
+    <h1>SNEAKER STORE</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="Web4.html">Products</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+</header>
 
-        <select required>
-            <option value="">Select Sneaker</option>
-            <option>Balenciaga</option>
-            <option>Chanel</option>
-            <option>Gucci</option>
-        </select>
+<div class="container">
+    <h2>Checkout</h2>
 
-        <input type="number"
-        placeholder="Quantity" min="1" required>
+    <div class="checkout-box">
 
-        <select required>
-            <option value="">Payment Method</option>
-            <option>Cash on Delivery</option>
-            
-        </select>
+        <div class="customer">
+            <h3>Customer Information</h3>
 
-        <button type="submit">
-            PLACE ORDER
-        </button>
+            <form>
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
 
-    </form>
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
 
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter phone number" required>
+
+                <label>Shipping Address</label>
+                <textarea placeholder="Enter your address" required></textarea>
+
+                <h3>Payment Method</h3>
+
+                <select required>
+                    <option value="">Select Payment</option>
+                    <option>Cash on Delivery</option>
+                    <option>KBZ Pay</option>
+                    <option>Wave Pay</option>
+                </select>
+
+                <button type="submit">Place Order</button>
+            </form>
+        </div>
+
+        
+    </div>
 </div>
 
-</section>
+<footer>
+    <p>© 2026 Sneaker Store. All Rights Reserved.</p>
+</footer>
+
 </body>
 </html>
